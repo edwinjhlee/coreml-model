@@ -1,0 +1,22 @@
+name	capability	original_model	original_size_mb	compressed_size_mb	precision	license	dataset	classes	input_shape
+yolov8n-detection	object_detection	ultralytics/yolov8n	6.2	5.5	fp16	AGPL-3.0	COCO	80	1x3x640x640
+mobilenet-v3-small-classification	torchvision/mobilenet_v3_small	9.8	4.3	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+mobilenet-v3-large-classification	torchvision/mobilenet_v3_large	21.1	9.4	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+resnet18-classification	torchvision/resnet18	44.7	20.0	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+resnet34-classification	torchvision/resnet34	83.3	37.0	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+resnet50-classification	torchvision/resnet50	97.8	44.0	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+resnet101-classification	torchvision/resnet101	170.5	77.0	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+efficientnet-b0-classification	torchvision/efficientnet_b0	20.5	9.1	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+efficientnet-b1-classification	torchvision/efficientnet_b1	30.0	14.0	fp16	Apache-2.0	ImageNet	1000	1x3x240x240
+efficientnet-v2-s-classification	torchvision/efficientnet_v2_s	83.0	38.0	fp16	Apache-2.0	ImageNet	1000	1x3x384x384
+efficientnet-v2-m-classification	torchvision/efficientnet_v2_m	208.0	94.0	fp16	Apache-2.0	ImageNet	1000	1x3x384x384
+squeezenet1-1-classification	torchvision/squeezenet1_1	4.7	2.1	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+shufflenet-v2-x0_5-classification	torchvision/shufflenet_v2_x0_5	5.4	2.4	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+shufflenet-v2-x1_0-classification	torchvision/shufflenet_v2_x1_0	8.9	4.0	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+googlenet-classification	torchvision/googlenet	25.4	11.0	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+inception-v3-classification	torchvision/inception_v3	104.0	42.0	fp16	Apache-2.0	ImageNet	1000	1x3x299x299
+vgg16-classification	torchvision/vgg16	527.8	236.0	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+vgg19-classification	torchvision/vgg19	548.1	252.0	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+alexnet-classification	torchvision/alexnet	233.1	107.0	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+densenet121-classification	torchvision/densenet121	31.0	14.0	fp16	Apache-2.0	ImageNet	1000	1x3x224x224
+densenet201-classification	torchvision/densenet201	77.6	36.0	fp16	Apache-2.0	ImageNet	1000	1x3x224x224

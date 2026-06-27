@@ -1,0 +1,212 @@
+# CoreML Model Index
+models:
+  - name: yolov8n-detection
+    capability: object_detection
+    original_model: ultralytics/yolov8n
+    original_size_mb: 6.2
+    compressed_size_mb: 5.5
+    precision: fp16
+    license: AGPL-3.0
+    dataset: COCO
+    classes: 80
+    input_shape: 1x3x640x640
+  - name: mobilenet-v3-small-classification
+    capability: image_classification
+    original_model: torchvision/mobilenet_v3_small
+    original_size_mb: 9.8
+    compressed_size_mb: 4.3
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: mobilenet-v3-large-classification
+    capability: image_classification
+    original_model: torchvision/mobilenet_v3_large
+    original_size_mb: 21.1
+    compressed_size_mb: 9.4
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: resnet18-classification
+    capability: image_classification
+    original_model: torchvision/resnet18
+    original_size_mb: 44.7
+    compressed_size_mb: 20.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: resnet34-classification
+    capability: image_classification
+    original_model: torchvision/resnet34
+    original_size_mb: 83.3
+    compressed_size_mb: 37.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: resnet50-classification
+    capability: image_classification
+    original_model: torchvision/resnet50
+    original_size_mb: 97.8
+    compressed_size_mb: 44.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: resnet101-classification
+    capability: image_classification
+    original_model: torchvision/resnet101
+    original_size_mb: 170.5
+    compressed_size_mb: 77.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: efficientnet-b0-classification
+    capability: image_classification
+    original_model: torchvision/efficientnet_b0
+    original_size_mb: 20.5
+    compressed_size_mb: 9.1
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: efficientnet-b1-classification
+    capability: image_classification
+    original_model: torchvision/efficientnet_b1
+    original_size_mb: 30.0
+    compressed_size_mb: 14.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x240x240
+  - name: efficientnet-v2-s-classification
+    capability: image_classification
+    original_model: torchvision/efficientnet_v2_s
+    original_size_mb: 83.0
+    compressed_size_mb: 38.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x384x384
+  - name: efficientnet-v2-m-classification
+    capability: image_classification
+    original_model: torchvision/efficientnet_v2_m
+    original_size_mb: 208.0
+    compressed_size_mb: 94.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x384x384
+  - name: squeezenet1-1-classification
+    capability: image_classification
+    original_model: torchvision/squeezenet1_1
+    original_size_mb: 4.7
+    compressed_size_mb: 2.1
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: shufflenet-v2-x0_5-classification
+    capability: image_classification
+    original_model: torchvision/shufflenet_v2_x0_5
+    original_size_mb: 5.4
+    compressed_size_mb: 2.4
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: shufflenet-v2-x1_0-classification
+    capability: image_classification
+    original_model: torchvision/shufflenet_v2_x1_0
+    original_size_mb: 8.9
+    compressed_size_mb: 4.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: googlenet-classification
+    capability: image_classification
+    original_model: torchvision/googlenet
+    original_size_mb: 25.4
+    compressed_size_mb: 11.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: inception-v3-classification
+    capability: image_classification
+    original_model: torchvision/inception_v3
+    original_size_mb: 104.0
+    compressed_size_mb: 42.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x299x299
+  - name: vgg16-classification
+    capability: image_classification
+    original_model: torchvision/vgg16
+    original_size_mb: 527.8
+    compressed_size_mb: 236.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: vgg19-classification
+    capability: image_classification
+    original_model: torchvision/vgg19
+    original_size_mb: 548.1
+    compressed_size_mb: 252.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: alexnet-classification
+    capability: image_classification
+    original_model: torchvision/alexnet
+    original_size_mb: 233.1
+    compressed_size_mb: 107.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: densenet121-classification
+    capability: image_classification
+    original_model: torchvision/densenet121
+    original_size_mb: 31.0
+    compressed_size_mb: 14.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
+  - name: densenet201-classification
+    capability: image_classification
+    original_model: torchvision/densenet201
+    original_size_mb: 77.6
+    compressed_size_mb: 36.0
+    precision: fp16
+    license: Apache-2.0
+    dataset: ImageNet
+    classes: 1000
+    input_shape: 1x3x224x224
